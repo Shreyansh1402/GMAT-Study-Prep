@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GMAT Prep Course</title>
+<meta name="claude:search" content="A complete GMAT preparation course as a web app. It has lessons for 18 topics across Quantitative Reasoning, Verbal Reasoning and Data Insights, plain-language theory with step-by-step animations, more than 4,000 practice questions ordered from easy to hard with worked solutions, a timed full exam, section tests, quick sets and topic drills, progress tracking and a mistakes list. Study tool, question bank, test prep, practice exam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<header class="top"><button id="menu" type="button" aria-label="Open topic list" aria-expanded="false">Topics</button><a class="brand" href="#home">GMAT Prep Course</a><span id="topstat" class="topstat"></span></header>
+<div class="shell">
+<nav id="side" aria-label="Course contents">
+ <a class="brand big" href="#home">GMAT Prep Course</a>
+ <div class="navgroup"><a class="nl" href="#home" data-v="home">Overview and study plan</a><a class="nl" href="#mock-test" data-v="mock-test">Timed tests</a><a class="nl" href="#mistakes" data-v="mistakes">My mistakes</a></div>
+ <div id="navtopics"></div>
+</nav>
+<main id="main">
+
+<section id="v-home" class="view">
+ <p class="eyebrow">Start here</p>
+ <h1>Everything on the GMAT, from first principles to hard questions</h1>
+ <p class="lead">Eighteen topics. Each has a lesson that explains the ideas in plain words, with an animation and worked examples, then more than 200 practice questions that start easy and get harder, every one with a worked solution. Finish a topic, check your mistakes, then test yourself against the clock.</p>
+ <div id="overall" class="overall"></div>
+
+ <h2>The exam at a glance</h2>
+ <div class="tw"><table class="data fmt">
+  <tr><th>Section</th><th>Questions</th><th>Time</th><th>Question types</th><th>Calculator</th></tr>
+  <tr><th>Quantitative Reasoning</th><td>21</td><td>45 min</td><td>Problem solving: arithmetic and algebra. No geometry.</td><td>No</td></tr>
+  <tr><th>Verbal Reasoning</th><td>23</td><td>45 min</td><td>Reading comprehension, critical reasoning. No grammar questions.</td><td>No</td></tr>
+  <tr><th>Data Insights</th><td>20</td><td>45 min</td><td>Data sufficiency, multi-source reasoning, table analysis, graphics interpretation, two-part analysis</td><td>On screen</td></tr>
+  <tr><th>Total</th><td>64</td><td>2 h 15 min</td><td colspan="2">One optional 10-minute break. Total score 205–805; each section is scored 60–90 and counts equally.</td></tr>
+ </table></div>
+ <ul class="facts">
+  <li><b>You choose the order</b> of the three sections.</li>
+  <li><b>The test adapts.</b> Answer correctly and the next question is harder. Early careless errors are costly, so accuracy on easy and medium questions matters more than heroics on hard ones.</li>
+  <li><b>You can bookmark questions and review them</b> at the end of a section, and change up to three answers per section, if time remains.</li>
+  <li><b>Unanswered questions are penalized.</b> Always finish. A guess is better than a blank.</li>
+  <li><b>Pace:</b> about 2 minutes per Quant question, just under 2 per Verbal question, and 2¼ per Data Insights question.</li>
+ </ul>
+
+ <h2>How to use this course</h2>
+ <ol class="how">
+  <li><b>Read the lesson</b> for a topic. Start with “In plain words”, play the animation, then copy the formulas and traps into your own notes.</li>
+  <li><b>Work the practice questions in order.</b> Easy questions build the method; medium questions are the bulk of the exam; hard questions separate high scores. Do every question on paper before you look at the solution.</li>
+  <li><b>Read the solution even when you were right.</b> Often there is a faster way.</li>
+  <li><b>Clear your mistakes list</b> before moving on. A question you got wrong is worth five you got right.</li>
+  <li><b>Finish each topic with a timed 10-question drill</b>, and take full section tests from week 4 onward to build pacing. In the last two weeks, sit the full three-section exam.</li>
+ </ol>
+
+ <h2>An eight-week plan</h2>
+ <div class="tw"><table class="data plan">
+  <tr><th>Week</th><th>Quant</th><th>Verbal</th><th>Data Insights</th><th>Tests</th></tr>
+  <tr><th>1</th><td>Number properties; percents</td><td>Critical reasoning lesson, easy set</td><td></td><td>One untimed section of each type as a baseline</td></tr>
+  <tr><th>2</th><td>Ratios; exponents and roots</td><td>Critical reasoning, medium set</td><td>Data sufficiency lesson</td><td></td></tr>
+  <tr><th>3</th><td>Linear algebra; quadratics and sequences</td><td>Reading comprehension lesson, first passages</td><td>Data sufficiency, easy and medium</td><td></td></tr>
+  <tr><th>4</th><td>Rates and work; profit and interest</td><td>Reading comprehension, medium passages</td><td>Table analysis; graphics</td><td>First timed Quant and Verbal sections</td></tr>
+  <tr><th>5</th><td>Statistics; overlapping sets</td><td>Critical reasoning, hard set</td><td>Two-part analysis</td><td>Timed Data Insights section</td></tr>
+  <tr><th>6</th><td>Counting and probability; redo all quant mistakes</td><td>Reading comprehension, hard passages</td><td>Multi-source reasoning; hard data sufficiency</td><td>One timed section every second day</td></tr>
+  <tr><th>7</th><td colspan="3">Hard-level questions in your three weakest topics. Empty the mistakes list.</td><td>All three sections back to back, twice</td></tr>
+  <tr><th>8</th><td colspan="3">Light review of formulas and traps. No new material in the last two days.</td><td>Official practice exams</td></tr>
+ </table></div>
+ <p class="note">Plan on 10 to 12 hours a week. If you have less time, keep the order and stretch the weeks.</p>
+
+ <h2>Test-day strategy</h2>
+ <ul class="facts">
+  <li><b>Set checkpoints.</b> In Quant, aim to have about 30 minutes left after question 7 and 15 minutes after question 14.</li>
+  <li><b>Know when to let go.</b> If you are stuck after 3 minutes, eliminate what you can, guess, bookmark and move on.</li>
+  <li><b>Use the answer choices.</b> Plug numbers in, estimate, and eliminate. You are finding the right choice, not writing a proof.</li>
+  <li><b>Write things down.</b> Most errors on easy questions are reading errors: solving for x when the question asked for x + y.</li>
+  <li><b>Start with your strongest section</b> to settle in, unless fatigue hits you hard; then put your weakest section first.</li>
+ </ul>
+ <p class="note">The questions in this course are original practice items written in the style of the exam. They are not official GMAT questions, and the timed tests here are not adaptive. Before your test date, take the official practice exams at <a href="https://www.mba.com">mba.com</a>; they are the only source of a realistic score.</p>
+</section>
+
+<section id="v-topic" class="view" hidden></section>
+<section id="v-mock" class="view" hidden></section>
+<section id="v-mistakes" class="view" hidden></section>
+</main>
+</div>
+<script>
+/*JS*/
+</script>
+</body>
+</html>
